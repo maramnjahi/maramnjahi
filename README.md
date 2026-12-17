@@ -13,7 +13,13 @@ Most of my work has been with **Flutter** on mobile, **React / Next.js** on the 
 | **Internship, IGE** | Leave management app with requests, approvals and notifications (Flutter, NestJS, MySQL). |
 | **Team projects** | Smart farming platform (React, Flutter, NestJS microservices) and a wardrobe app (Android/Kotlin, NestJS). |
 
-The public repositories below are the ones I can share.
+### Public projects
+
+| Project | What it shows |
+|---|---|
+| [webhook-inbox](https://github.com/maramnjahi/webhook-inbox) | NestJS service that receives webhooks reliably: HMAC signatures, replay protection, idempotency, retries with backoff, dead-letter queue. Jest e2e tests, Docker, CI. |
+| [safe-sql-mcp](https://github.com/maramnjahi/safe-sql-mcp) | MCP server that gives AI assistants read-only SQL access to SQLite, with engine-level write checks, row caps and sensitive-column masking. TypeScript, Vitest, CI. |
+| [job_application_tracker](https://github.com/maramnjahi/job_application_tracker) | Flutter app to track job applications with a calendar of deadlines. GetX, offline storage, unit tests, CI. |
 
 ### Stack
 
