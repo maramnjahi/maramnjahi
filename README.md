@@ -1,6 +1,6 @@
 ## Hi, I'm Maram
 
-Computer Science Engineer (ESPRIT, 2026) working on mobile and full-stack applications.
+Computer Science Engineer (ESPRIT, 2026) working on mobile and full-stack applications. Portfolio: [maramnjahi.me](https://maramnjahi.me)
 
 Most of my work has been with **Flutter** on mobile, **React / Next.js** on the web and **NestJS** on the backend, with MySQL, MongoDB and Firebase underneath. My final-year project added some applied AI (RAG, camera-based movement analysis) and workflow automation with n8n.
 
